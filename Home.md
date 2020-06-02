@@ -1,1 +1,2 @@
 ## Welcome to the JANQ!
+This API (or wrapper to be more accurate), incorporates ESP8266/32 wifi libraries to automate the connection of networks. It will also parse the incomming requests from a device or server
