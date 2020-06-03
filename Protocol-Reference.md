@@ -1,4 +1,3 @@
-# Protocol Reference
 ### UDP Slave Packet(Port 4123)
 A packet to a server(UDP) can look something like this:
 
@@ -18,3 +17,7 @@ The message in this case are a request to the server. The server have a record o
 `192.168.0.1/actionpage.php?Servo=$&Speed$&`
 
 This is what the server saves and uses for future requests
+
+### Request Parser
+The parser only looks for predefined variables from the initialize function, any nondefined variables will be disgarded.
+*STRING and INT*: There are no check whether the variable type are int or string. if the request are `/actionpage.php?Servo=420` you can get it as a INT(420) or a STRING("420")
