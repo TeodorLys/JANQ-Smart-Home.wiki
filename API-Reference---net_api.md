@@ -64,8 +64,8 @@ boolean: true if a request was received
 ````
 
 ## parameter(String name, *RETURN TYPE*)
-Returns given parameters parsed from the _got_request _call
-This has a few different return types: GET_STRING, GET_INT, GET_EXISTANCE
+Returns given parameters parsed from the _got_request_ call
+This has a few different return types: GET_STRING, GET_INT, GET_EXISTANCE and...
 
 _**GET_ARRAY:**_
 This one needs alittle more! SEE: [Protocol Reference](https://github.com/TeodorLys/JANQ-Smart-Home/wiki/Protocol-Reference)
