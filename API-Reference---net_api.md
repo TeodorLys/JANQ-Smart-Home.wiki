@@ -64,7 +64,7 @@ boolean: true if a request was received
 ````
 
 ## parameter(String name, *RETURN TYPE*)
-Returns given parameters parsed from the _got_request_ call
+Returns given parameters parsed from the _got_request_ call.
 This has a few different return types: GET_STRING, GET_INT, GET_EXISTANCE and...
 
 _**GET_ARRAY:**_
