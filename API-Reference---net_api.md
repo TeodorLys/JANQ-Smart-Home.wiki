@@ -68,7 +68,7 @@ Returns given parameters parsed from the _got_request _call
 This has a few different return types: GET_STRING, GET_INT, GET_EXISTANCE
 
 _**GET_ARRAY:**_
-This one needs alittle more! SEE: TODO: add a link to the protocol reference
+This one needs alittle more! SEE: [Protocol Reference](https://github.com/TeodorLys/JANQ-Smart-Home/wiki/Protocol-Reference)
 
 ````C++  
  void loop() {
